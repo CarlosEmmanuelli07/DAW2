@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web Recreada</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Estilos para el Encabezado Principal (h1) */
+        .header-box {
+            background-color: #008000; /* Verde oscuro */
+            color: white;
+            padding: 10px 20px;
+            margin-bottom: 20px;
+        }
+        .header-box h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        /* Estilos para el texto azul y en negrita */
+        .blue-text {
+            color: blue;
+            font-weight: bold;
+        }
+        
+        /* Estilos para el subtítulo (h3) */
+        h3 {
+            color: red;
+            font-size: 18px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        /* Estilos para el enlace */
+        a {
+            color: #008000; /* Verde */
+            text-decoration: none;
+            display: block; /* Para que ocupe toda la línea */
+            margin-bottom: 15px;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contenedor para simular el aspecto vertical del video (como un Short) */
+        .video-container {
+            width: 200px; 
+            height: 355px; /* Proporción 9:16 */
+            margin-top: 5px;
+        }
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-box">
+        <h1>Este es el encabezado principal y emplea etiquetas h1.</h1>
+    </div>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam malesuada vehicula dictum. Integer tristique sapien nec lectus lobortis placerat. 
+        <span class="blue-text">HAZ ESTE TEXTO AZUL</span>. Vestibulum molestie semper facilisis. Vestibulum finibus sit amet metus eget elementum. Morbi sed eros orci. 
+        <span class="blue-text">HAZ ESTE TEXTO AZUL</span>. Nullam lacinia interdum felis sit amet aliquet.
+    </p>
+
+    <h3>Esto es un subtítulo que utiliza un elemento encabezado de nivel 3</h3>
+
+    <a href="https://www.google.com" target="_blank">Soy un link a google</a>
+
+    <div class="video-container">
+        <iframe 
+            src="https://www.youtube.com/embed/CjO9JVlbQSM?controls=1" 
+            title="Pomeranian Doesn't Ap..." 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>

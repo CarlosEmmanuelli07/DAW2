@@ -1,0 +1,121 @@
+100 EJERCICIOS DE PYTHON (Dificultad progresiva, con uso de funciones)
+------------------------------------------------------------------------
+1. Muestra por pantalla 'Hola, mundo'. Luego crea una función saludar() que haga lo mismo.
+DONE
+2. Pide un nombre por teclado y salúdalo con una función saluda(nombre).
+DONE
+3. Escribe una función cuadrado(n) que devuelva n al cuadrado y úsala con un número pedido al usuario.
+DONE
+4. Crea una función es_par(n) que diga si un entero es par. Úsala para imprimir 'PAR' o 'IMPAR'.
+DONE
+5. Define una función area_rectangulo(ancho, alto) que calcule el área con datos del usuario.
+DONE
+6. Implementa una función maximo(a, b) que devuelva el mayor de dos números sin usar max().
+DONE
+7. Escribe una función euros_a_centimos(euros) y conviértelo con dos decimales controlando la entrada.
+DONE
+8. Define una función promedio(a, b, c) y úsala para 3 números introducidos por teclado.
+DONE
+9. Crea una función kmh_a_ms(kmh) que convierta km/h a m/s. Pruébala con entrada del usuario.
+DONE
+10. Implementa una función signo(n) que devuelva -1, 0 o 1 según el valor de n.
+DONE
+11. Escribe una función es_bisiesto(anio) que determine si un año es bisiesto.
+DONE
+12. Crea una función calificacion(nota) que devuelva 'suspenso', 'aprobado', 'notable' o 'sobresaliente'.
+DONE
+13. Implementa una función tarifa_luz(kwh) con tramos de precio y devuelve el coste total.
+
+14. Haz una función tarifa_taxi(km, minutos) con tarifa mínima y suplementos nocturnos.
+15. Implementa una función imc(peso, altura) que devuelva el índice y la categoría.
+16. Define una función mayor_de_tres(a, b, c) sin usar estructuras de datos ni max().
+17. Implementa una función es_primo(n) que devuelva True/False y pruébala con varios números.
+DONE
+18. Crea una función dias_mes(mes, anio) que devuelva los días del mes considerando bisiestos.
+
+19. Escribe una función costo_llamada(minutos) con facturación por bloques de 30 s redondeando hacia arriba.
+20. Implementa una función redondeo_banco(x, decimales) que emule el redondeo bancario.
+21. Pide una cadena y crea una función contar_vocales(texto).
+22. Implementa una función es_palindromo(texto) que ignore espacios y acentos.
+23. Crea una función limpiar_acentos(texto) y úsala para normalizar una frase.
+24. Implementa una función contar_palabras(texto) que devuelva cuántas palabras hay.
+25. Define una función primera_mayuscula(texto) que ponga en mayúscula la primera letra de cada oración.
+26. Crea una función censurar(texto, prohibidas) que reemplace palabras por asteriscos.
+27. Implementa una función extraer_hashtags(texto) que devuelva una lista con todos los hashtags (#algo).
+28. Escribe una función buscar_y_reemplazar(texto, objetivo, reemplazo, ignorar_mayusculas=True).
+29. Implementa una función frecuencia_caracteres(texto) que devuelva un diccionario con conteos.
+30. Crea una función anagramas(a, b) que diga si dos palabras son anagramas (ignora espacios/acentos).
+31. Pide N y crea una función suma_n(n) que sume del 1 a n. Evita bucles usando fórmulas si quieres.
+32. Implementa una función fibonacci(n) que devuelva la lista de los n primeros números de Fibonacci.
+33. Crea una función factorial(n) iterativa y otra recursiva; compara resultados.
+34. Implementa una función mcd(a, b) con el algoritmo de Euclides.
+35. Escribe una función mcm(a, b) usando mcd(a, b).
+36. Implementa una función primos_hasta(n) que devuelva la lista de primos ≤ n (tamiz o prueba simple).
+37. Crea una función suma_digitos(n) y otra persistencia_multiplicativa(n); pruébalas.
+38. Implementa una función convertir_base(n, base) para bases 2..16.
+39. Escribe una función contar_divisores(n) y clasifica un número como primo, perfecto, abundante o defectivo.
+40. Implementa una función aproximar_pi(n_terminos) con la serie de Leibniz y calcula el error.
+41. Pide una lista de enteros y crea una función media(lista), mediana(lista) y moda(lista).
+42. Implementa una función normalizar(lista) que convierta los valores a rango [0, 1].
+43. Crea funciones ordenar_burbuja(lista) y ordenar_insercion(lista); mide operaciones aproximadas.
+44. Implementa buscar_lineal(lista, x) y buscar_binaria(lista_ordenada, x); compara pruebas.
+45. Escribe una función comprimir_espacios(texto) que elimine espacios repetidos.
+46. Implementa una función unir_unicos(lista1, lista2) que devuelva la unión sin repetidos.
+47. Crea una función interseccion(lista1, lista2) y otra diferencia(lista1, lista2).
+48. Implementa una función rotar(lista, k) que rote k posiciones a la derecha.
+49. Escribe una función sublistas(lista, tam) que devuelva todas las sublistas consecutivas de tamaño tam.
+50. Implementa una función aplanar(lista_anidada) que devuelva una lista sin anidamiento.
+51. Lee números hasta que el usuario escriba 'fin'. Crea funciones para parsear, validar y acumular estadísticas.
+52. Implementa un menú de consola con funciones para alta, baja y listado en una lista de tareas (en memoria).
+53. Crea funciones para validar NIF/DNI (letra de control) y pruébalas con varias entradas.
+54. Implementa una función generar_contrasena(longitud, usar_mayus, usar_num, usar_simbolos).
+55. Escribe funciones para cifrar/descifrar con un cifrado César configurable (desplazamiento).
+56. Implementa una función evaluar_polaca(tokens) que evalúe expresiones en notación polaca inversa.
+57. Crea una función calcular_media_movil(lista, ventana) y aplícala a datos introducidos por el usuario.
+58. Implementa una calculadora de matrices 2×2 con funciones suma, resta, multiplicación y determinante.
+59. Escribe funciones para convertir entre formatos de tiempo: 'HH:MM:SS' ↔ segundos.
+60. Implementa un validador de contraseñas por reglas (longitud mínima, clases de caracteres, listas prohibidas).
+61. Trabaja con archivos: crea funciones leer_lineas(path), escribir_lineas(path, lineas) y añade al final.
+62. Implementa una función contar_lineas_palabras_chars(path) que devuelva estadísticas de un archivo de texto.
+63. Crea una función copiar_archivo(origen, destino) con manejo de excepciones (archivo no existe, permisos).
+64. Implementa un registro simple en disco: agregar_registro(path, dict) y listar_registros(path) en CSV.
+65. Escribe funciones para leer un CSV de productos (nombre, precio, stock) y calcular valor total de inventario.
+66. Implementa importación/exportación JSON de una lista de diccionarios: cargar_json(path), guardar_json(path).
+67. Crea una función buscar_en_archivo(path, patron) que devuelva líneas que coinciden (usa 'in' o regex).
+68. Implementa un 'tail' simple: leer_ultimas_lineas(path, n).
+69. Escribe una función dividir_archivo(path, tam_max_bytes) que cree varios fragmentos numerados.
+70. Implementa una función fusionar_archivos(paths, destino) preservando el orden.
+71. Crea una función fecha_valida(yyyy_mm_dd) que valide fechas y devuelva un objeto date.
+72. Implementa funciones para sumar, restar y diferenciar fechas (date, datetime, timedelta).
+73. Escribe una función cronometro(segundos) que cuente regresivamente mostrando tiempo restante.
+74. Implementa un planificador simple en consola: programa tareas para ejecutarse después de X segundos (mock).
+75. Crea una función parsear_logs(path) que extraiga IPs, fechas y rutas de un log web (formato común).
+76. Implementa una función validar_email(correo) con expresiones regulares y casos límite.
+77. Escribe una función extraer_urls(texto) que devuelva todas las URLs válidas de un texto.
+78. Implementa un analizador de texto: frecuencias de palabras, top 10, palabras únicas, longitud media.
+79. Crea una función normalizar_texto(texto) que baje a minúsculas, quite puntuación y acentos.
+80. Implementa un corrector simple: sugiere palabras cercanas por distancia de Levenshtein (función distancia).
+81. Escribe funciones generadoras: gen_fibonacci(), gen_primos(), gen_potencias(base). Úsalas en un bucle.
+82. Implementa decoradores medir_tiempo(func) y reintentar(n) para funciones que pueden fallar aleatoriamente.
+83. Crea funciones de orden superior: aplicar(func, lista), filtrar(pred, lista), reducir(func, lista, init).
+84. Implementa una función memoizar(func) que cachee resultados por argumentos inmutables.
+85. Escribe una función que lea un CSV grande y procese en streams (yield) para reducir memoria.
+86. Implementa un parser de argumentos de línea de comandos con argparse para una utilidad de renombrado.
+87. Crea una función que valide un esquema de diccionario (tipos y claves requeridas) y lance excepciones claras.
+88. Implementa un mini motor de plantillas: render(plantilla, contexto) reemplazando {{clave}} por valores.
+89. Escribe funciones para simular una cola (queue) y una pila (stack) con listas y manejar operaciones.
+90. Implementa un algoritmo de backtracking para resolver el problema de las N reinas (n dado).
+91. Construye un menú de consola para una agenda de contactos con funciones: añadir, buscar, editar, borrar. Persiste en JSON.
+92. Implementa un gestor de tareas con prioridades (heapq). Funciones para añadir, extraer y listar.
+93. Crea una utilidad de línea de comandos que comprima/descomprima archivos usando zipfile. Usa funciones claras.
+94. Implementa un analizador de CSV con validación y reporte de errores a un archivo de log.
+95. Escribe un convertidor de unidades modular (longitud, masa, temperatura) con funciones y subcomandos.
+96. Implementa un motorcito de reglas: dadas reglas (predicado→acción), evalúa sobre datos de entrada.
+97. Crea un validador IBAN español: funciones para limpiar, reordenar y calcular dígitos de control.
+98. Implementa un sistema de reservas de asientos en consola con mapa (lista de listas) y funciones de negocio.
+99. Escribe una pequeña librería de utilidades de texto (paquete con __init__.py) y un script que la use.
+100. Proyecto final: crea una app de consola con menú y submenús que gestione estudiantes y calificaciones.
+- Debe tener módulos separados (datos, lógica, interfaz).
+- Usar funciones puras donde sea posible.
+- Persistencia en JSON/CSV.
+- Validación, manejo de errores y pruebas básicas (doctest o unittest).

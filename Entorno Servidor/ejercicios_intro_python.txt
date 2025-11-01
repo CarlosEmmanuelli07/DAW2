@@ -1,0 +1,41 @@
+20 Ejercicios Introductorios en Python (sin métodos)
+
+1.  Escribe un programa que muestre en pantalla el texto: Hola Mundo
+
+2.  Pide al usuario dos números y muestra el resultado de sumarlos.
+
+3.  Pide al usuario dos números y muestra el resultado de restarlos, multiplicarlos y dividirlos.
+
+4.  Pide un número y muestra si es par o impar.
+
+5.  Pide dos números y muestra cuál es mayor (o si son iguales).
+
+6.  Pide la edad al usuario y muestra si es mayor de edad (18 o más).
+
+7.  Pide base y altura, y calcula el área.
+
+8.  Pide base y altura, y calcula el área.
+
+9.  Pide una temperatura en grados Celsius y muestra su equivalente en Fahrenheit.
+
+10. Pide un número y muestra su tabla de multiplicar del 1 al 10.
+
+11. Pide un número N y muestra en pantalla todos los números del 1 al N.
+
+12. Pide un número N y calcula la suma de todos los números desde 1 hasta N.
+
+13. Pide un número entero y calcula su factorial usando un bucle.
+
+14. Define un número fijo en el programa (por ejemplo 7). Pide al usuario que lo adivine hasta que lo consiga.
+
+15. Pide un número N y muestra todos los pares desde 1 hasta N.
+
+16. Pide un número N y muestra todos los impares desde 1 hasta N.
+
+17. Pide un número N y muestra una cuenta atrás desde N hasta 0.
+
+18. Pide un número N y calcula la suma de todos los números pares entre 1 y N.
+
+19. Suma de impares hasta N Pide un número N y calcula la suma de todos los números impares entre 1 y N.
+
+20. Pide un número y comprueba si es primo (divisible solo entre 1 y él mismo).
